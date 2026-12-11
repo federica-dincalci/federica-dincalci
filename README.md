@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Federica d'Incalci  
 
-💻 **.NET & Full Stack Developer**  
+💻 **Full Stack .NET Developer**  
 🚀 Passionate about coding and technology since childhood  
 📍 Turin, Italy  
 
